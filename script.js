@@ -111,7 +111,7 @@ const CONFIG = {
       desc: 'A personal space for notes and ideas — a small writing project built to practice putting together clean, functional interfaces.',
       tech: ['HTML', 'CSS', 'JavaScript'],
       github: 'https://github.com/sonalpriyanshi529/Priyanshi-Thoughts',
-      demo: ''
+      demo: 'https://sonalpriyanshi529.github.io/Priyanshi-Thoughts/'
     }
     // Add a new project by copying the block above ⬆ — that's it.
   ],
